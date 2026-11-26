@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Завдання</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Open Sans", "Segoe UI", Arial, sans-serif; background: #dfe3ec; color: #161616; min-height: 100vh; }
+
+  header { background: #f1f1f1; border-bottom: 1px solid #555; }
+  header .bar { max-width: 1200px; margin: 0 auto; height: 80px; padding: 0 24px; display: flex; align-items: center; }
+  .logo svg { height: 56px; width: 56px; display: block; }
+  nav { display: flex; margin-left: 120px; }
+  nav a { text-decoration: none; color: #161616; font-size: 16px; width: 220px; }
+  nav a:hover, nav a.active { color: #4a90d9; }
+
+  main { max-width: 1200px; margin: 0 auto; padding: 44px 40px 56px; }
+  .task { background: #8a909b; border: 1px solid #161616; border-radius: 12px; color: #fff; padding: 36px 28px; line-height: 1.8; margin-bottom: 40px; }
+
+  .panel { background: #f1f1f1; padding: 28px; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 760px; text-align: center; font-size: 15px; }
+  th, td { border: 1px solid #d3d3d3; padding: 16px 10px; }
+  th { background: #ededed; font-weight: 600; }
+  td { background: #fff; }
+  .source { margin-top: 8px; font-size: 13px; color: #888; }
+
+  @media (max-width: 800px) {
+    header .bar { padding: 0 12px; }
+    nav { margin-left: 16px; }
+    nav a { width: auto; margin-right: 18px; font-size: 14px; }
+    main { padding: 20px 16px; }
+    .panel { padding: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="Логотип">
+      <svg viewBox="0 0 100 100"><path fill="#161616" d="M62 6c-14 0-26 9-26 22 0 9 6 14 11 19 4 4 6 7 4 12-2 4-7 5-12 4-4-1-8 0-10 3-3 4-1 9 3 12 5 4 13 6 22 6 18 0 32-12 32-30 0-9-4-15-9-19-4-4-7-7-5-12 1-3 5-5 9-5-3-8-11-12-19-12zM30 66c-5 0-9 3-9 8s4 8 9 8 9-3 9-8-4-8-9-8z"/><circle cx="24" cy="73" r="1.8" fill="#f1f1f1"/></svg>
+    </a>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a class="active" href="tasks.html">Завдання</a>
+      <a href="team.html">Моя команда</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="task">
+    Завдання 3 та 4. Таблиця курсів валют 6 * 6<br>
+    Вимога: створити матрицю взаємних курсів 6 валют<br>
+    Значення курсів можна взяти з сайту НБУ / інших банків чи обмінників на поточну дату, та розрахувати інші курси.
+  </section>
+
+  <section class="panel">
+    <!-- Змініть "Варіант N" на свій номер варіанта -->
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th colspan="2" rowspan="2">Варіант N</th>
+            <th colspan="6">Купівля 22.11.2026</th>
+          </tr>
+          <tr>
+            <th>UAH</th><th>USD</th><th>EUR</th><th>MXN</th><th>BRL</th><th>SGD</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th rowspan="6">Продаж 22.11.2026</th>
+            <th>UAH</th><td>1</td><td>45.15545</td><td>49.63000</td><td>2.39530</td><td>7.65340</td><td>35.26000</td>
+          </tr>
+          <tr>
+            <th>USD</th><td>0.0221457</td><td>1</td><td>1.09909</td><td>0.0530456</td><td>0.16949</td><td>0.780858</td>
+          </tr>
+          <tr>
+            <th>EUR</th><td>0.0201491</td><td>0.909842</td><td>1</td><td>0.0482631</td><td>0.154209</td><td>0.710457</td>
+          </tr>
+          <tr>
+            <th>MXN</th><td>0.417484</td><td>18.85169</td><td>20.71974</td><td>1</td><td>3.19517</td><td>14.72049</td>
+          </tr>
+          <tr>
+            <th>BRL</th><td>0.130661</td><td>5.90005</td><td>6.48470</td><td>0.312972</td><td>1</td><td>4.60710</td>
+          </tr>
+          <tr>
+            <th>SGD</th><td>0.0283607</td><td>1.28064</td><td>1.40754</td><td>0.0679325</td><td>0.217056</td><td>1</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="source">Джерело: monobank</p>
+  </section>
+</main>
+
+</body>
+</html>

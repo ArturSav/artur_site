@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Моя команда</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Open Sans", "Segoe UI", Arial, sans-serif; background: #dfe3ec; color: #161616; min-height: 100vh; }
+
+  header { background: #f1f1f1; border-bottom: 1px solid #555; }
+  header .bar { max-width: 1200px; margin: 0 auto; height: 80px; padding: 0 24px; display: flex; align-items: center; }
+  .logo svg { height: 56px; width: 56px; display: block; }
+  nav { display: flex; margin-left: 120px; }
+  nav a { text-decoration: none; color: #161616; font-size: 16px; width: 220px; }
+  nav a:hover, nav a.active { color: #4a90d9; }
+
+  main { max-width: 1200px; margin: 0 auto; padding: 44px 40px 56px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: stretch; min-height: 420px; }
+  .box { background: #ccd2db; border-radius: 18px; padding: 32px; }
+  .box h2 { font-size: 20px; font-weight: 600; margin-bottom: 16px; }
+  .box p { font-size: 17px; line-height: 1.7; }
+  .box p + p, .box ul.topics { margin-top: 14px; }
+  ul { list-style: none; font-size: 17px; line-height: 1.8; }
+  .members li { font-size: 20px; margin-bottom: 8px; }
+  .members a { color: #4a90d9; text-decoration: none; }
+  .members a:hover { text-decoration: underline; }
+
+  @media (max-width: 800px) {
+    header .bar { padding: 0 12px; }
+    nav { margin-left: 16px; }
+    nav a { width: auto; margin-right: 18px; font-size: 14px; }
+    main { padding: 20px 16px; }
+    .two { grid-template-columns: 1fr; min-height: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="Логотип">
+      <svg viewBox="0 0 100 100"><path fill="#161616" d="M62 6c-14 0-26 9-26 22 0 9 6 14 11 19 4 4 6 7 4 12-2 4-7 5-12 4-4-1-8 0-10 3-3 4-1 9 3 12 5 4 13 6 22 6 18 0 32-12 32-30 0-9-4-15-9-19-4-4-7-7-5-12 1-3 5-5 9-5-3-8-11-12-19-12zM30 66c-5 0-9 3-9 8s4 8 9 8 9-3 9-8-4-8-9-8z"/><circle cx="24" cy="73" r="1.8" fill="#f1f1f1"/></svg>
+    </a>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="tasks.html">Завдання</a>
+      <a class="active" href="team.html">Моя команда</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="two">
+
+    <!-- ===== Ліва рамка: текст про команду (редагуйте тут) ===== -->
+    <section class="box">
+      <h2>Про команду</h2>
+      <p>Ми невелика група студентів, яка разом виконує навчальні проєкти з вебтехнологій і допомагає одне одному рухатися далі.</p>
+      <p>Чим ми займаємося:</p>
+      <ul class="topics">
+        <li>• розбираємося з основами верстки та веброзробки;</li>
+        <li>• створюємо й публікуємо власні вебсторінки;</li>
+        <li>• ділимося знаннями та підтримуємо одне одного.</li>
+      </ul>
+    </section>
+
+    <!-- ===== Права рамка: список учасників (порожній) ===== -->
+    <section class="box">
+      <h2>Моя команда</h2>
+      <ul class="members">
+        <!-- Додавайте учасників сюди, по одному рядку, наприклад:
+        <li>Прізвище І. — <a href="https://github.com/">GitHub</a> | <a href="#">Сайт</a></li>
+        -->
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+</body>
+</html>
